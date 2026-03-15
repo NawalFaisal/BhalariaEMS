@@ -1,0 +1,11 @@
+.git
+.gcloudignore
+node_modules
+.next
+out
+build
+.vscode
+.env*
+serviceAccountKey.json
+# ensure env.public IS included
+!env.public
